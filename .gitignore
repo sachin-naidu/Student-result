@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# Student-level data and generated outputs should not be pushed to GitHub.
+decision_tree_students_1000_rows.xlsx
+student_train_predictions.csv
+student_test_predictions.csv
+plot_tree.png
+*.joblib
